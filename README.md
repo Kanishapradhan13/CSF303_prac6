@@ -19,8 +19,8 @@ The search process was tricky because it follows bits step by step and then chec
 
 PATRICIA Tries are useful for sparse data or binary data like IP addresses because they use less space than normal Tries.
 
+![alt text](assets/image2.png)
 
-![alt text](assets/image.png)
 
 ### Reflection 3 — Manacher's Algorithm
 
@@ -31,4 +31,4 @@ The best part was the “mirror trick,” where information from one side of a p
 Overall, it is a smart and efficient algorithm that shows how optimization can greatly improve performance.
 
 
-![alt text](assets/image2.png)
+![alt text](assets/image.png)
